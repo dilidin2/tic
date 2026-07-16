@@ -1,4 +1,6 @@
-# Il Fabbro di Pietracalda
+# ✍️ Creative Writing — Non-TIC Output (Control)
+
+## Il Fabbro di Pietracalda
 
 Le prime luci dell'alba non erano ancora arrivate sulla cresta della montagna, ma il fuoco era già vivo. Elia tirava la mantice con le braccia che conoscevano quel movimento come si conosce un respiro. A cinquant'anni, ogni tritolo del focolare gli parlava: il colore giallo del metallo pronto, il grido acuto quando una lama era temperata male, il silenzio pesante di un lavoro finito bene.
 
@@ -33,3 +35,14 @@ Elia avvolse la campana in una pezzuola di lino e la mise nella cesta grande. La
 Il sentiero verso il cimitero saliva tra i pini. Il vento portava già l'odore del bronzo caldo e del ferro temprato. Dietro di lui, la forgia si spegneva da sola, brace su brace, fino all'ultimo respiro nero.
 
 Quando arrivò in cima, il sole era una ferita rossa nell'orizzonte. Ettore lo vide arrivare e fece un passo avanti. Elia scese dal mulo, posò la cesta sulla terra, aprì la custodia di cuoio con le mani che non tremavano più, e mise ogni cosa nelle sue mani — prima una, poi l'altra — senza guardare il suo amico negli occhi, mentre la campana cominciava a suonare per la prima volta.
+
+---
+
+## 📊 Non-TIC Analysis Notes
+
+> ⚠️ **Observations on the control output:**
+>
+> - **Timeline issue:** The story says "alle sette" Marco arrives, then "alle nove" the captain arrives, but then Elia starts melting bronze at "dieci" and iron at "undici" — yet by noon both items are already in advanced stages. The timeline is compressed unrealistically for two complex forging tasks
+> - **Contradiction:** The bell is described as having "superficie levigata come un palmo di mano" (smooth surface) right after being poured, but casting requires filing/polishing — this step is skipped
+> - **Explicit explanation vs showing:** The story tells us more directly about emotions ("mani tremanti — non per la fatica, ma per un'altra ragione che non nominò mai") rather than letting details carry the subtext
+> - **Longer, more expository:** Adds backstory (child's name, fear of thunder, friend's past dialogue) that enriches context but dilutes the tightness of the constraint
