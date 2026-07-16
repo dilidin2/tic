@@ -42,7 +42,7 @@ This repository contains initial proof-of-concept tests comparing outputs **with
 
 All tests were run under identical conditions to ensure fair comparison:
 
-- **Harness:** [pi](https://github.com/earendil-works/pi-coding-agent) — the same coding agent environment for both runs
+- **Harness:** [pi](https://pi.dev/) — the same coding agent environment for both runs
 - **Model:** Qwen 3.6 27B (fine-tuned variant from Hugging Face) — same model, same session config
 - **Variables:** The only difference is whether or not the TIC skill was loaded and triggered
 
